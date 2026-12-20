@@ -5,7 +5,7 @@ Java / Spring Boot / Python
 
 Portfolio Developer
 
-## LinkedIn
+### LinkedIn
   [https://linedin.com/in/](https://www.linkedin.com/in/atsushi-nishikai/)
 
 ## Main Projects
