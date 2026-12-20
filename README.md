@@ -5,6 +5,9 @@ Java / Spring Boot / Python
 
 Portfolio Developer
 
+## LinkedIn
+  [https://linedin.com/in/](https://www.linkedin.com/in/atsushi-nishikai/)
+
 ## Main Projects
 
 - Portfolio Monitor System
@@ -44,5 +47,3 @@ Portfolio Developer
   - [FastAPI-PostgreSQL-native SQL](https://db-framework-tests-production-39bb.up.railway.app/)
   - [FastAPI-PostgreSQL-SQLAlchemy](https://db-framework-tests-production-3a41.up.railway.app/)	
   - [Django-PostgreSQL](https://db-framework-tests-production-6732.up.railway.app/)	
-### LinkedIn
-  [https://linedin.com/in/](https://www.linkedin.com/in/atsushi-nishikai/)
